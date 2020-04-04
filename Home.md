@@ -1,5 +1,7 @@
 Welcome to the rosettadrone wiki!
 
+To FLY YOU MUST DISABLE THE SAFETY LOCK IN THE UPPER RIGHT CORNER::::
+
 I will start writing down what I do, by a strok of luck I got the gStreamer latency down to almost nothing.
 Se this video on YouTube as a benchmark for futer work. 
 
