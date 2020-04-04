@@ -1,4 +1,4 @@
-Welcome to the rosettadrone wiki!
+Welcome to the Rosettadrone 2 wiki!
 
 To FLY YOU MUST DISABLE THE SAFETY LOCK IN THE UPPER RIGHT CORNER::::
 
