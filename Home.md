@@ -1,5 +1,7 @@
 Welcome to the Rosettadrone 2 wiki!
 
+**Finally, we got some good resources helping out, the video issue will be checked in ASAP, as well as other issues with GOTO etc. **
+
 To FLY YOU MUST DISABLE THE SAFETY LOCK IN THE UPPER RIGHT CORNER::::
 
 I will start writing down what I do, by a strok of luck I got the gStreamer latency down to almost nothing.
