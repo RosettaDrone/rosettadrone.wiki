@@ -22,7 +22,8 @@ Buttons:
 C1, C2, and C3 buttons on the DJO controller are mapped to CH 5, 6, and 7 on the RC to QGC or MavProxy/DroneKit
 CH 8 = the AI button, this allows the user to start additional functionality on the PC without having to move focus from the controller. In Dronekit you can subscribe to these buttons to activate functions...
 
-# RosettaDrone 2 is now updated to DJI SDK 4.13...
+# RosettaDrone 3 is now updated to DJI SDK 4.16.1 ...
+
 ## 3. Des. 2020: Main is merged with the work branch, thanks for all the help.
 
 Rosetta Drone 2 tested on **DJI Air, Mavic 2 and Matrice 210 V2 with X7 camera** series 
