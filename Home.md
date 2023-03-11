@@ -1,4 +1,4 @@
-Welcome to the Rosettadrone 2 wiki!
+Welcome to the Rosettadrone 3 wiki!
 
 **Finally, we got some good resources helping out, the video issue will be checked in ASAP, as well as other issues with GOTO etc. **
 
@@ -13,14 +13,14 @@ Testing:
 Be aware that you can tap 5 times on the drone image at the boot screen to bypass the need for connecting a drone (for GUI work only)
 
 Simulator:
-Also you can tap the simulator to test you're flying without actually fly, but then you need the actual Drone connected.
+Also, you can tap the simulator to test you're flying without actually flying, but then you need the actual Drone connected.
 
 Compatibility:
 Still no video to QGC for Mavic Air, but other than that is also works fine. 
 
 Buttons:
-C1, C2 and C3 buttons on the DJO controller is mapped to CH 5, 6 and 7 on the RC to QGC or MavProxy/DroneKit
-CH 8 = the AI button, this allow the user to start additional functionality on the PC without having to move focus from the controller. In Dronekit you can subscribe to these buttons to activate functions...
+C1, C2, and C3 buttons on the DJO controller are mapped to CH 5, 6, and 7 on the RC to QGC or MavProxy/DroneKit
+CH 8 = the AI button, this allows the user to start additional functionality on the PC without having to move focus from the controller. In Dronekit you can subscribe to these buttons to activate functions...
 
 # RosettaDrone 2 is now updated to DJI SDK 4.13...
 ## 3. Des. 2020: Main is merged with the work branch, thanks for all the help.
